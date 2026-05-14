@@ -1,4 +1,4 @@
-import Lab3.Lab2.bmi as bmi
+import Lab2.bmi as bmi
 
 
 def test_bmi_normal_weight():
