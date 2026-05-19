@@ -36,6 +36,13 @@ def get_employees_by_dept(department):
             result.append(item)
     # Add your implementation from here
 
+def get_employees_by_name(name):
+    result = []
+    for item in employee_data:
+        if item['name'] == name:
+            result.append(item)
+    return result
+
 
     return result
 
@@ -60,6 +67,7 @@ def display_main_menu():
     print("2 - Display average salary")
     print("3 - Display employee within age range")
     print("4 - Display employee in a department")
+    print("5 - Display employee info")
 
 
     print("Q - Quit")
@@ -84,9 +92,13 @@ def display_main_menu():
         department = input("Name of Department = ")
         employee_info = get_employees_by_dept(department)
         display_records(employee_info)
-        print (employee_info)
     elif option == 'Q':
         quit()
+
+    elif option == '5':
+        Name = input("name of employee =")
+        employee_info = get_employees_by_name(Name)
+        display_records(employee_info)
 
 def main():
 
